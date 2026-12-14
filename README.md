@@ -1,10 +1,10 @@
 # Merhaba, ben Taha 👋
 
-**Yapay zekâ destekli ürün geliştirici.** Bilgisayar mühendisliğinde mezuniyet aşamasındayım; öncesinde yedi yıl senior 3D artist olarak çalıştım. Bugün yapay zekâyı yazılımın, iş modellerinin ve ürünlerin içine yerleştiren sistemler tasarlıyorum: ajan tabanlı otonom sistemler, LLM altyapıları ve kullanıcının gerçekten kullandığı ürünler.
+**Yapay zekâ destekli ürün geliştirici.** Bilgisayar mühendisliğinde mezuniyet aşamasındayım; öncesinde 2017–2024 arasında 3D artist olarak çalışıp senior seviyeye geldim. Bugün yapay zekâyı yazılımın, iş modellerinin ve ürünlerin içine yerleştiren sistemler tasarlıyorum: ajan tabanlı otonom sistemler, LLM altyapıları ve kullanıcının gerçekten kullandığı ürünler.
 
 *AI product developer. Former senior 3D artist, now building agent-based systems, LLM infrastructure and AI-first products.*
 
-[LinkedIn](https://www.linkedin.com/in/taha-arvas/) · [ArtStation](https://www.artstation.com/deizer) · arvasstaha@gmail.com
+[LinkedIn](https://www.linkedin.com/in/taha-arvas/) · [ArtStation](https://www.artstation.com/deizer)
 
 ## Öne çıkan ürünler
 
@@ -27,4 +27,4 @@
 
 ## Kullandıklarım
 
-Python · TypeScript / Node.js · Java · Dart / Flutter · Next.js · PostgreSQL · Docker · MCP · LLM ajanları · three.js / WebGL · Blender
+Python · TypeScript / Node.js · Java · Dart / Flutter · Next.js · PostgreSQL · Docker · MCP · LLM ajanları · three.js / WebGL
