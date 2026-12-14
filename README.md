@@ -13,7 +13,7 @@
 | [**Toptancım**](https://github.com/qDeizer/toptancimB2B-showcase) | Toptancı ve perakendeci için yapay zekâ destekli B2B platform: doğal dille iş analizi, öneri ve satış tahmini modelleri, ürün görseli stüdyosu, sipariş / cari / tahsilat akışı. |
 | [**Fener**](https://github.com/qDeizer/fener-showcase) | Psikologlar için çok kiracılı klinik platform: randevu planlama, şifreli seans notları, danışan portalı ve onaylı yapay zekâ asistanı. |
 | [**PBR Texture Studio**](https://github.com/qDeizer/pbr-texture-studio) | İstemden ya da referans görselden oyun motorlarına hazır, dikişsiz 3D malzeme setleri üreten yapay zekâ stüdyosu. |
-| [**Visual Agent Teacher**](https://github.com/qDeizer/visual-agent-teacher) | Teknik konuları etkileşimli görsel derslere dönüştüren yapay zekâ ajanı. [Örnek dersler ▶](https://qdeizer.github.io/visual-agent-teacher/demo/) |
+| [**Visual Teacher**](https://github.com/qDeizer/visual-teacher) | Teknik konuları adım adım etkileşimli görsel derslere dönüştüren çok ajanlı yapay zekâ hattı. [Örnek ders ▶](https://qdeizer.github.io/visual-teacher/demo/) · [ilk sürüm](https://github.com/qDeizer/visual-teacher-v1) |
 | [**Thing-Graph**](https://github.com/qDeizer/thing-graph-showcase) | Soruyu küçük sorulara bölüp canlı bir bilgi grafiğinde biriktiren, olayları 2D/3D zaman motoruyla canlandıran düşünme sistemi. |
 | [**Flow MCP**](https://github.com/qDeizer/flow-mcp) · [**openMCP**](https://github.com/qDeizer/openMCP) | Yapay zekâ ajanlarına Google Flow'u ve ChatGPT hesabının yeteneklerini açan açık kaynak MCP köprüleri. |
 | [**Cizi Code**](https://cizicode.me) | Önde gelen modelleri tek hesapla Claude Code, Codex ve benzeri araçlara bağlayan, 250'den fazla müşterili LLM gateway. |
